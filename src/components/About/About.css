@@ -1,0 +1,63 @@
+.about {
+    width: 90%;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+.about__content{
+    padding: 1rem;
+    text-align: center;
+    border:1px solid red
+}
+.about__title {
+    font-size: 2rem;
+    margin: 0 0 1rem 0; 
+    color: var(--secondary);
+}
+.about__paragraph {
+    text-align: center;
+    font-weight: 400;
+    line-height: 1.6; 
+}
+.about__figure{
+    display: none;
+}
+@media (width >= 768px) {
+    .about {
+        border: 1px solid orange;
+        max-width: 1400px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    /* 5. En lugar de width: 50%, se usa flex: 1 y min-width: 0 para repartir el espacio
+          de forma exacta considerando el gap y evitar que el SVG empuje o desborde */
+    .about__content,
+    .about__figure {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .about__figure {
+        display: block;
+        margin: 0;
+        border: 1px solid blue;
+        overflow: hidden;
+    }
+
+    .about__picture {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .about__title {
+        text-transform: uppercase;
+        text-decoration: underline;
+        font-size: 2.5rem;
+    }
+}
